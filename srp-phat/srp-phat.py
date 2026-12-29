@@ -28,7 +28,7 @@ PAIRS = [(i, j) for i in range(4) for j in range(i + 1, 4)]                  # t
 def sph2cart(az_deg, el_deg):
     az, el = np.deg2rad(az_deg), np.deg2rad(el_deg)
     return np.stack([np.cos(el) * np.cos(az), np.cos(el) * np.sin(az), np.sin(el)], -1)
-
+# Recheck this after reading. there is possible optimization here.
 
 def cart2sph(v):
     v = np.asarray(v)
